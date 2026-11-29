@@ -1,8 +1,8 @@
 ===================================================
-Creating Non-Coherent NoC Project with CXS 
+Creating Flowplex Project
 ===================================================
 
-The **Create Project** workflow initializes a clean workspace tailored for **Non-Coherent NoC 2.0 (CXS)** topologies utilizing CXS packet transport. This configuration loads high-throughput streaming credit-based interfaces and non-coherent transport bridges for systems that do not require hardware-managed cache coherency.
+The **Create Project** workflow initializes a clean workspace tailored for **Flowplex** topologies utilizing CXS packet transport. This configuration loads high-throughput streaming credit-based interfaces and non-coherent transport bridges for systems that do not require hardware-managed cache coherency.
 
 --------------------------------------------------------------------------------
 
@@ -11,8 +11,8 @@ Project Settings Configuration Options
 
 The Project Settings wizard panel allows you to configure essential design rules and data sources before generating your hardware canvas layout.
 
-.. image:: images/cxs_createproject.png
-   :alt: Non-Coherent NoC (CXS) project wizard configuration options modal
+.. image:: images/flowplex_createproject.png
+   :alt: Flowplex project wizard configuration options modal
    :align: center
    :width: 65%
 
@@ -27,8 +27,8 @@ The Project Settings wizard panel allows you to configure essential design rules
      - Dropdown Selector
      - Selects the target fabric architecture. Options include:
        
-       * **Non-Coherent NoC 1.0 (SIG-NATIVE)** — Activates memory-mapped routing.
-       * **Non-Coherent NoC 2.0 (CXS)** — Activates CXS packet transport. 
+       * **Non-Coherent NoC (SIG-NATIVE)** — Activates memory-mapped routing.
+       * **Flowplex** — Activates CXS packet transport. 
        * **Coherent NoC** — Toggles cache-coherent (CHI) structures.
        * *Integration* — *(Currently not implemented).*
    * - **Project Name**
@@ -55,11 +55,14 @@ The database registration engine enforces strict validation rules on the project
 Launching Your Workspace
 ========================================
 
-Once you have verified and entered the project name, check the **Design** tab to see the topology. 
+Once you have verified and entered the project name, check the **Design** tab to see the topology and **Overview** tab for configuring Interfaces.
 
-.. image:: images/cxs_blankcanvas.png
-   :alt: Non-Coherent NoC (CXS) project Blank Canvas
+.. image:: images/flowplex_overview.png
+   :alt: Flowplex Overview Tab
    :align: center
    :width: 65%
 
-
+.. image:: images/flowplex_designtab.png
+   :alt: Flowplex project Sample Design Tab
+   :align: center
+   :width: 65%
