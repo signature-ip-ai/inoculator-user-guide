@@ -167,6 +167,8 @@ Use the quick links below to jump straight to your workspace or explore the full
    flowplexvirtualdevice
    flowplexlatencybandwidth
    flowplexclockfrequency
+   flowplexvalidation
+
 
 
 .. toctree::
@@ -192,9 +194,14 @@ Use the quick links below to jump straight to your workspace or explore the full
    :hidden:
    :caption: Integration Project Workflow
 
-
    integrationproject
 
+.. toctree::
+   :maxdepth: 2
+   :hidden:
+   :caption: CachePlex Workflow
+
+   createcacheplex
 
 .. toctree::
    :maxdepth: 2
