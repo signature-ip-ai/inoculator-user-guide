@@ -92,7 +92,7 @@ The Virtual Device gets its own row in **ADDRESS MAP**, after the Slaves:
      - 1 B
  
 Set the **Base** and **Size** of the Virtual Device in the same way as for a
-Slave. See :ref:`flowplex-address-map`.
+Slave. See :ref:`flowplexaddressmap`.
  
 .. important::
  
