@@ -52,7 +52,7 @@ Checks
      - Make sure the connections on the canvas match the
        **Physical Connectivity** matrix on the **OVERVIEW** tab.
    * - **Linkports: Must be fully connected**
-     - Connect each Linkport. See :ref:`flowplex-linkport`.
+     - Connect each Linkport. See :ref:`flowplexlinkportconfig`
    * - **Address Map: Must be valid**
  
        * No slave with blank address
@@ -61,13 +61,13 @@ Checks
      - In the **ADDRESS MAP**, set a **Base** for every Slave and Virtual
        Device that is listed. Keep every address within the NoC Address
        Width, and make sure no two ranges overlap. See
-       :ref:`flowplex-address-map`.
+       :ref:`flowplexaddressmap`.
    * - **Routing Table: All connectivities routed**
      - Open **Configure Routes** and add the missing routes, or click
-       **Generate Routes**. See :ref:`flowplex-routing-table`.
+       **Generate Routes**. See :ref:`flowplexrouting`.
    * - **Routing Table: All linkports have routes**
      - Add at least one route through each listed Linkport. See
-       :ref:`flowplex-routing-table`.
+       :ref:`flowplexrouting`.
  
 Example
 =======
