@@ -41,6 +41,7 @@ Available values:
 * APB3
 * SRAM
 * ROM
+* CSX
  
 .. note::
  
