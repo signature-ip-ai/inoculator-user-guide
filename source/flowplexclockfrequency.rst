@@ -68,4 +68,3 @@ only. Decimals are allowed, for example ``533.33``.
    collapse the **Edit Ix** or **Edit Ex** section with the arrow on its
    header.
  
-CXS ports have the same ``CLK_MHZ`` setting. See :ref:`flowplex-cxs`.
