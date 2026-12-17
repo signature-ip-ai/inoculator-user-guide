@@ -164,6 +164,9 @@ Use the quick links below to jump straight to your workspace or explore the full
    flowplexlinkportconfig
    flowplexaddressmap
    flowplexrouting
+   flowplexvirtualdevice
+   flowplexlatencybandwidth
+   flowplexclockfrequency
 
 
 .. toctree::
