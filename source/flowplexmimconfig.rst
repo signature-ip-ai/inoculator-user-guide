@@ -37,6 +37,7 @@ Available values:
 * AHB3
 * APB5
 * APB3
+* CXS
  
 .. note::
  
